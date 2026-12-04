@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">GeekCMS</title>
+  <desc id="desc">PHP + MySQL 内容管理系统，支持 GeekTemplate HTML 标签模板。</desc>
+  <rect width="1280" height="320" rx="20" fill="#111f33"/>
+  <path d="M980 0h300v320H830z" fill="#182b46"/>
+  <path d="M1175 0h105v320h-255z" fill="#203956"/>
+  <rect x="64" y="67" width="76" height="76" rx="17" fill="#2563eb"/>
+  <g transform="translate(64 67) scale(1.9)"><path d="M28 13a11 11 0 1 0 1 13V20H19v4h6v1a7 7 0 1 1-1-10z" fill="#fff"/></g>
+  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="162" y="123" font-size="57" font-weight="700" letter-spacing="-1" fill="#fff">GeekCMS</text>
+    <text x="65" y="196" font-size="28" fill="#e0e9f6">PHP + MySQL 内容管理系统</text>
+    <text x="66" y="250" font-size="18" fill="#99b0cc">内容模型 / HTML 标签模板 / 权限管理 / 多站点</text>
+    <rect x="1010" y="221" width="203" height="40" rx="8" fill="#2563eb"/>
+    <text x="1111" y="247" font-size="19" text-anchor="middle" fill="#fff">jeekcms.cn</text>
+    <text x="1010" y="95" font-size="15" letter-spacing="3" fill="#99b0cc">CONTENT MANAGEMENT</text>
+    <text x="1010" y="143" font-size="26" font-weight="600" fill="#fff">GeekTemplate</text>
+    <text x="1010" y="180" font-size="18" fill="#b4c7df">HTML · Tags · Extensions</text>
+  </g>
+</svg>
