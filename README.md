@@ -21,25 +21,41 @@ GeekCMS 是一套基于 **PHP + MySQL** 的内容管理系统，适合搭建企�
 
 本仓库用于项目介绍与界面展示，CMS 安装包和在线手册由 [GeekCMS 官网](https://jeekcms.cn) 提供。当前提供开发预览版。
 
+## 前台预览
+
+以下为 GeekCMS 默认内容主题的实际运行界面，可通过 HTML 标签模板替换为自己的页面设计。
+
+### 网站首页
+
+栏目导航、焦点文章、内容列表与搜索，内容由后台发布并通过 GeekTemplate 输出。
+
+![GeekCMS 前台首页：栏目导航、焦点文章与内容展示](assets/frontend-home-20261207.jpg)
+
+### 文章详情
+
+展示文章标题、摘要、发布信息、封面与正文，并提供读者评论入口。
+
+![GeekCMS 前台文章详情](assets/frontend-article-20261207.jpg)
+
 ## 后台预览
 
 ### 内容管理
 
 搜索、栏目和状态筛选、草稿与发布、批量处理、回收站集中在内容工作区。
 
-![GeekCMS 内容管理后台：文章列表、筛选与批量操作](assets/content.jpg)
+![GeekCMS 内容管理后台：文章列表、筛选与批量操作](assets/content-b3b3dbf67a75.jpg)
 
 ### 栏目管理
 
 管理网站栏目结构，为栏目绑定内容模型与模板，组织文章、产品和单页。
 
-![GeekCMS 栏目管理后台](assets/categories.jpg)
+![GeekCMS 栏目管理后台](assets/categories-528a01118922.jpg)
 
 ### 缓存管理
 
 查看缓存数量、占用空间和过期情况，按首页、列表、详情、配置、栏目数据及模板编译分别清理。
 
-![GeekCMS 缓存管理后台：分类清理与统计](assets/cache.jpg)
+![GeekCMS 缓存管理后台：分类清理与统计](assets/cache-c96aeaa5156d.jpg)
 
 ## 功能一览
 
